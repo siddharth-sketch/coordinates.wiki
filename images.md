@@ -1,0 +1,1 @@
+![world cup](https://resources.pulse.icc-cricket.com/photo-resources/2023/09/28/8cb47afc-cc96-47d2-95a3-eeeb983ce0e0/Trophy.jpeg?width=845&height=563)
